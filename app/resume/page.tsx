@@ -5,7 +5,7 @@ import { ResumeContent } from '@/components/ResumeContent';
 
 export const metadata: Metadata = {
   title: 'Resume',
-  description: 'Resume and professional summary for Jason Tyler Rodriguez.',
+  description: 'Jason Tyler Rodriguez’s resume: quality engineering, test automation, accessibility, and shared component development.',
 };
 
 export default function ResumePage() {
