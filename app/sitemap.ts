@@ -12,6 +12,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/projects/timely',
     '/projects/cirrus',
     '/work/enterprise',
+    '/work/automation',
     '/experience',
     '/resume',
     '/contact',

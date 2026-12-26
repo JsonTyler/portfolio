@@ -3,7 +3,7 @@ import type { SiteMetadata } from './types';
 export const SITE_METADATA: SiteMetadata = {
   title: 'Jason Tyler Rodriguez',
   description:
-    'Front-end engineer with eight years of professional experience and a strong UX focus.',
+    'Software engineer focused on quality engineering, accessibility, and test automation. Playwright, axe-core, shared Blazor components, and AI-assisted review workflows.',
   author: 'Jason Tyler Rodriguez',
   email: 'jasontylerrodriguez@gmail.com',
   github: 'https://github.com/JsonTyler',

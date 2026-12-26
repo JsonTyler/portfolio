@@ -9,8 +9,8 @@ export default function ProjectsPage() {
   return <LocalizedContent>{<div className="work-page">
     <section className="gradient-bg hero-padding border-b"><div className="container-max">
       <p className="eyebrow">Portfolio</p><h1 className="hero-title">Selected work</h1>
-      <p className="hero-subtitle reading-measure">Enterprise engineering and UX, a working context-memory app, and interactive product concepts.</p>
-      <Link className="story-link focus-ring" href="/work/enterprise">Explore enterprise UX & shared components →</Link>
+      <p className="hero-subtitle reading-measure">Accessibility automation, shared components, independent tools, and published research.</p>
+      <Link className="story-link focus-ring" href="/work/automation">Explore accessibility & review automation →</Link><br /><Link className="story-link focus-ring" href="/work/enterprise">Explore enterprise UX & shared components →</Link>
     </div></section>
     <section className="section-padding" aria-labelledby="selected-projects-heading"><div className="container-max">
       <h2 id="selected-projects-heading" className="sr-only">Selected projects</h2>

@@ -13,7 +13,8 @@ export function Footer({ embedded = false }: { embedded?: boolean }) {
             © {currentYear} {SITE_METADATA.author}{!embedded && '. Building practical software with thoughtful UX.'}
           </p>
           <div className="flex flex-wrap items-center gap-1 sm:justify-end">
-            <div id="motion-control-slot" />
+            <a className="inline-flex min-h-11 items-center px-2 text-xs md:text-sm focus-ring" href="/experience">Experience</a>
+            <a className="inline-flex min-h-11 items-center px-2 text-xs md:text-sm focus-ring" href="/about">About</a>
             {SOCIAL_LINKS.map((link) => (
               <a
                 key={link.href}

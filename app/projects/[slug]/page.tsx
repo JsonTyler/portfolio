@@ -35,11 +35,11 @@ export default async function ProjectPage({ params }: Props) {
       </section>
       {project.comingSoon && <div className="container-max case-study-content"><p>More to share soon.</p></div>}
       {!project.comingSoon && <>
-        <div className="container-max case-visual"><ProjectVisual slug={project.slug} title={project.title} priority /></div>
-        <div id="project-story" className="case-study-content"><nav className="container-max" aria-label="Return to portfolio"><a className="story-link focus-ring" href={slug === 'framed' ? '/#overview' : `/#${slug}`}>← Back to portfolio</a></nav>{slug === 'datadustr-tools' ? <DataDustrToolsCaseStudy /> : slug === 'timely' ? <TimelyCaseStudy /> : slug === 'cirrus' ? <CirrusCaseStudy /> : slug === 'threadkeep' ? <ThreadkeepCaseStudy /> : <FramedCaseStudy />}</div>
+        <div id="project-preview" className="container-max case-visual"><ProjectVisual slug={project.slug} title={project.title} priority /></div>
+        <div id="project-story" className="case-study-content"><nav className="container-max" aria-label="Return to portfolio"><a className="story-link focus-ring" href="/">← Back to portfolio</a></nav>{slug === 'datadustr-tools' ? <DataDustrToolsCaseStudy /> : slug === 'timely' ? <TimelyCaseStudy /> : slug === 'cirrus' ? <CirrusCaseStudy /> : slug === 'threadkeep' ? <ThreadkeepCaseStudy /> : <FramedCaseStudy />}</div>
       </>}
       <nav className="container-max story-navigation" aria-label="Project navigation">
-        <ButtonLink href={slug === 'framed' ? '/#overview' : `/#${project.slug}`} variant="secondary">← Back to portfolio</ButtonLink>
+        <ButtonLink href="/" variant="secondary">← Back to portfolio</ButtonLink>
         <ButtonLink href="/projects" variant="secondary">← Selected work</ButtonLink>
         {links.map((link) => <ButtonLink key={link.href} href={link.href} variant="tertiary" external>{link.label}</ButtonLink>)}
       </nav>

@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 
 export default function EnterpriseWorkPage() {
   return <LocalizedContent>{<>
-    <nav className="container-max story-navigation" aria-label="Return to portfolio"><a className="story-link focus-ring" href="/#design-library">← Back to portfolio</a></nav>
+    <nav className="container-max story-navigation" aria-label="Return to portfolio"><a className="story-link focus-ring" href="/">← Back to portfolio</a></nav>
     <DesignLibraryCaseStudy />
   </>}</LocalizedContent>;
 }

@@ -24,12 +24,16 @@ export function DesignLibraryCaseStudy() {
       <p>I connected reusable controls with documented UX standards and the workflows teams were building, so design and implementation could follow the same patterns.</p>
     </section>
     <section>
+      <h2>Testing the shared library</h2>
+      <p>I built TestCafe end-to-end tests for the shared component library and use bUnit for Blazor component testing.</p>
+    </section>
+    <section>
       <h2>What the work demonstrates</h2>
       <p>Ownership of an existing design system, coordination across design and engineering, and delivery within an enterprise platform. The public playground makes the component patterns available to inspect.</p>
     </section>
     <section>
       <h2>Related work</h2>
-      <p><a className="story-link focus-ring" href="/#cirrus/details">Read the compact-mode case study →</a></p>
+      <p><a className="story-link focus-ring" href="/projects/cirrus">Read the compact-mode case study →</a></p>
     </section>
   </div>}</LocalizedContent>;
 }
