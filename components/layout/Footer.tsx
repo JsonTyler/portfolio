@@ -1,16 +1,17 @@
 
+import styles from './HiringChrome.module.css';
 import { LocalizedContent } from '@/components/LanguageProvider';
 import { SITE_METADATA, SOCIAL_LINKS } from '@/lib/constants';
 
-export function Footer({ embedded = false }: { embedded?: boolean }) {
+export function Footer(_props: { embedded?: boolean }) {
   const currentYear = new Date().getFullYear();
 
   return <LocalizedContent>{(
     <footer className="border-t border-slate-200 bg-white" style={{ padding: 0 }}>
-      <div className="container-max py-2.5 md:py-3">
+      <div className={styles.footerRow}>
         <div className="flex flex-col sm:flex-row gap-2 sm:gap-4 sm:items-center">
           <p className="footer-copy flex-1 min-w-0 text-xs md:text-sm text-slate-600">
-            © {currentYear} {SITE_METADATA.author}{!embedded && '. Building practical software with thoughtful UX.'}
+            © {currentYear} {SITE_METADATA.author}
           </p>
           <div className="flex flex-wrap items-center gap-1 sm:justify-end">
             <a className="inline-flex min-h-11 items-center px-2 text-xs md:text-sm focus-ring" href="/experience">Experience</a>
